@@ -1,0 +1,42 @@
+======================================================================
+TEST SUITE: Student Grade Calculator
+======================================================================
+
+Test Case 1: Standard 'A' Grade
+- Input Name: Priya
+- Input Marks: 95
+- Expected Output: Marks: 95/100 | Grade: A | "Outstanding achievement!..."
+- Status: PASS
+
+Test Case 2: Boundary for 'B' Grade
+- Input Name: Amit
+- Input Marks: 80
+- Expected Output: Marks: 80/100 | Grade: B | "Very Good! Keep it up! 👍"
+- Status: PASS
+
+Test Case 3: Boundary for 'C' Grade
+- Input Name: Rahul
+- Input Marks: 79
+- Expected Output: Marks: 79/100 | Grade: C | "Good effort!..."
+- Status: PASS
+
+Test Case 4: Failing Grade 'F'
+- Input Name: Sneha
+- Input Marks: 45
+- Expected Output: Marks: 45/100 | Grade: F | "Don't be discouraged!..."
+- Status: PASS
+
+Test Case 5: Out of Range Input (Upper)
+- Input: 105 -> Re-prompt -> 85
+- Expected Output: "⚠️ Invalid range! Marks must be between 0 and 100." followed by re-entry.
+- Status: PASS
+
+Test Case 6: Out of Range Input (Lower)
+- Input: -5 -> Re-prompt -> 65
+- Expected Output: "⚠️ Invalid range! Marks must be between 0 and 100." followed by re-entry.
+- Status: PASS
+
+Test Case 7: Non-numeric String Input
+- Input: "eighty" -> Re-prompt -> 88
+- Expected Output: "⚠️ Invalid input! Please enter a valid numerical value."
+- Status: PASS
